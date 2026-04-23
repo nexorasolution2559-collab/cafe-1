@@ -1,0 +1,193 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Haven Cafe</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/scrollreveal"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f8f4ef;
+      overflow-x: hidden;
+      color: #2d1f1a;
+    }
+
+    .glass {
+      background: rgba(255,255,255,0.7);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255,255,255,0.4);
+    }
+
+    .glow {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(100px);
+      z-index: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur-lg border-b border-[#e7ddd3]">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-2xl bg-[#8b5e3c] text-white flex items-center justify-center text-xl font-bold shadow-lg">
+          B
+        </div>
+        <div>
+          <h1 class="text-2xl font-bold">Brew Haven Cafe</h1>
+          <p class="text-sm text-[#8a6b57]">Coffee • Desserts • Comfort</p>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex gap-8 text-sm font-medium text-[#6b4e3d]">
+        <a href="#menu" class="hover:text-[#8b5e3c] transition">Menu</a>
+        <a href="#about" class="hover:text-[#8b5e3c] transition">About</a>
+        <a href="#gallery" class="hover:text-[#8b5e3c] transition">Gallery</a>
+        <a href="#reviews" class="hover:text-[#8b5e3c] transition">Reviews</a>
+        <a href="#contact" class="hover:text-[#8b5e3c] transition">Contact</a>
+      </nav>
+
+      <a href="#contact" class="hidden md:inline-flex bg-[#8b5e3c] hover:bg-[#734a2e] text-white px-6 py-3 rounded-full font-semibold transition shadow-xl">
+        Reserve Table
+      </a>
+    </div>
+  </header>
+
+  <section class="relative overflow-hidden pt-40 pb-24 px-6">
+    <div class="glow bg-amber-200/40 w-96 h-96 top-0 -left-20"></div>
+    <div class="glow bg-orange-100/40 w-[30rem] h-[30rem] top-20 right-0"></div>
+
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center relative z-10">
+      <div>
+        <div class="inline-flex items-center gap-2 rounded-full border border-[#e7ddd3] bg-white px-5 py-2 text-sm text-[#8b5e3c] font-medium mb-8 shadow-md">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Open Daily From 8 AM - 11 PM
+        </div>
+
+        <h2 class="text-5xl md:text-7xl font-bold leading-tight">
+          Fresh Coffee.
+          <span class="text-[#8b5e3c] block">Warm Ambience.</span>
+        </h2>
+
+        <p class="mt-8 text-lg text-[#6b4e3d] max-w-2xl leading-relaxed">
+          Brew Haven Cafe offers handcrafted coffee, delicious desserts, premium snacks, and a cozy space to relax, work, or meet friends.
+        </p>
+
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="#menu" class="bg-[#8b5e3c] hover:bg-[#734a2e] text-white px-8 py-4 rounded-full font-semibold shadow-xl transition hover:-translate-y-1">
+            View Menu
+          </a>
+          <a href="#contact" class="border border-[#d7c6b5] bg-white px-8 py-4 rounded-full font-semibold text-[#6b4e3d] hover:border-[#8b5e3c] hover:text-[#8b5e3c] transition">
+            Book a Table
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12">
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#8b5e3c]">50+</h4>
+            <p class="text-[#8a6b57] mt-2 text-sm">Coffee Varieties</p>
+          </div>
+
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#8b5e3c]">1000+</h4>
+            <p class="text-[#8a6b57] mt-2 text-sm">Happy Customers</p>
+          </div>
+
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#8b5e3c]">Fresh</h4>
+            <p class="text-[#8a6b57] mt-2 text-sm">Bakery Items</p>
+          </div>
+
+          <div class="glass rounded-3xl p-5 text-center shadow-lg">
+            <h4 class="text-3xl font-bold text-[#8b5e3c]">Free</h4>
+            <p class="text-[#8a6b57] mt-2 text-sm">WiFi</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="absolute -left-6 top-6 w-full h-full rounded-[2rem] bg-[#eadbcf]"></div>
+
+        <div class="relative rounded-[2rem] overflow-hidden shadow-2xl border border-[#e7ddd3]">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?q=80&w=1200&auto=format&fit=crop" class="w-full h-[650px] object-cover" alt="Cafe" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto text-center">
+      <p class="text-[#8b5e3c] uppercase tracking-[0.3em] font-semibold">Menu</p>
+      <h3 class="text-5xl font-bold mt-4">Popular Items</h3>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mt-16">
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Cappuccino</h4>
+          <p class="text-[#6b4e3d] mt-4">Rich espresso with creamy milk foam.</p>
+          <p class="text-[#8b5e3c] text-xl font-bold mt-6">₹180</p>
+        </div>
+
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Cold Coffee</h4>
+          <p class="text-[#6b4e3d] mt-4">Refreshing chilled coffee with whipped cream.</p>
+          <p class="text-[#8b5e3c] text-xl font-bold mt-6">₹220</p>
+        </div>
+
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Chocolate Pastry</h4>
+          <p class="text-[#6b4e3d] mt-4">Fresh bakery dessert loved by everyone.</p>
+          <p class="text-[#8b5e3c] text-xl font-bold mt-6">₹150</p>
+        </div>
+
+        <div class="glass rounded-[2rem] p-8 shadow-lg hover:-translate-y-2 transition duration-300">
+          <h4 class="text-2xl font-bold">Veg Sandwich</h4>
+          <p class="text-[#6b4e3d] mt-4">Loaded sandwich with fresh vegetables and cheese.</p>
+          <p class="text-[#8b5e3c] text-xl font-bold mt-6">₹190</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-24 px-6 bg-[#f1e8df]">
+    <div class="max-w-5xl mx-auto glass rounded-[2rem] p-10 shadow-2xl">
+      <div class="text-center">
+        <h3 class="text-5xl font-bold">Reserve Your Table</h3>
+        <p class="text-[#6b4e3d] mt-4 text-lg">Book a table or contact Brew Haven Cafe for private events and group bookings.</p>
+      </div>
+
+      <form class="grid md:grid-cols-2 gap-6 mt-12">
+        <input type="text" placeholder="Your Name" class="rounded-2xl border border-[#d7c6b5] px-5 py-4 outline-none focus:border-[#8b5e3c]" />
+        <input type="email" placeholder="Email Address" class="rounded-2xl border border-[#d7c6b5] px-5 py-4 outline-none focus:border-[#8b5e3c]" />
+        <input type="text" placeholder="Phone Number" class="rounded-2xl border border-[#d7c6b5] px-5 py-4 outline-none focus:border-[#8b5e3c]" />
+        <input type="text" placeholder="Number of Guests" class="rounded-2xl border border-[#d7c6b5] px-5 py-4 outline-none focus:border-[#8b5e3c]" />
+        <textarea rows="5" placeholder="Special Request" class="md:col-span-2 rounded-2xl border border-[#d7c6b5] px-5 py-4 outline-none focus:border-[#8b5e3c]"></textarea>
+        <button class="md:col-span-2 bg-[#8b5e3c] hover:bg-[#734a2e] text-white py-4 rounded-2xl font-semibold shadow-lg transition">
+          Reserve Now
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    ScrollReveal().reveal('section > div', {
+      distance: '60px',
+      duration: 1200,
+      easing: 'ease-out',
+      origin: 'bottom',
+      interval: 150,
+      reset: false
+    });
+  </script>
+
+</body>
+</html>
+```
